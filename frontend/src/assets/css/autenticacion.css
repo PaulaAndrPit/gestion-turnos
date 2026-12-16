@@ -1,0 +1,54 @@
+.fondo-autenticacion {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: calc(100vh - 90px);
+    padding: 60px 20px;
+}
+
+.fondo-autenticacion::before {
+    content: '';
+    position: absolute;
+    inset: -8px;
+    z-index: -1;
+
+    background-image:
+
+        linear-gradient(
+            rgba(18, 59, 88, 0.76),
+            rgba(23, 74, 110, 0.80)
+        ),
+
+        url('../images/frente-curzas.png');
+
+    background-size: cover;
+    background-position: center;
+
+    filter: blur(3px);
+}
+
+.fondo-autenticacion > * {
+    position: relative;
+    width: 100%;
+}
+
+.fondo-autenticacion .tarjeta-autenticacion {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.22);
+    border-top: 5px solid var(--azul-institucional);
+    margin: 0 auto;
+}
+
+@media (max-width: 600px) {
+
+    .fondo-autenticacion {
+        padding: 30px 15px;
+    }
+
+}

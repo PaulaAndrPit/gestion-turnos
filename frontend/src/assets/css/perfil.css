@@ -1,0 +1,338 @@
+/* CONTENEDOR PRINCIPAL */
+
+.pagina-perfil {
+    max-width: 950px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+
+/* ENCABEZADO */
+
+.encabezado-perfil h1 {
+    color: #174a6e;
+    font-size: 30px;
+    margin: 20px 0 10px;
+}
+
+.encabezado-perfil p {
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.enlace-volver {
+    color: #174a6e;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.enlace-volver:hover {
+    text-decoration: underline;
+}
+
+
+/* TARJETAS */
+
+.tarjeta-perfil {
+    background-color: white;
+    border: 1px solid #e0e5eb;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+.tarjeta-perfil h2 {
+    color: #174a6e;
+    font-size: 22px;
+    margin: 0 0 10px;
+}
+
+.encabezado-tarjeta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #e0e5eb;
+}
+
+.encabezado-tarjeta p {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0;
+}
+
+
+/* PRESENTACIÓN DEL USUARIO */
+
+.resumen-usuario {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    border-top: 5px solid #174a6e;
+}
+
+.avatar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 85px;
+    height: 85px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: #174a6e;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.identidad {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.identidad h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.identidad p {
+    color: #64748b;
+    margin: 0 0 12px;
+}
+
+.etiqueta-rol {
+    display: inline-block;
+    background-color: #e4eff7;
+    color: #174a6e;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.estado-cuenta {
+    background-color: #dcfce7;
+    color: #166534;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.estado-cuenta.inactiva {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+
+/* FORMULARIOS */
+
+.grilla-datos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.campo label {
+    color: #344054;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.campo input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: white;
+    color: #344054;
+    font-size: 15px;
+}
+
+.campo input:focus {
+    outline: 2px solid #3679a5;
+    outline-offset: 2px;
+}
+
+.campo input[readonly] {
+    background-color: #f4f6f9;
+    border-color: #e0e5eb;
+    color: #475569;
+}
+
+.campo input:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.campo small {
+    color: #64748b;
+    font-size: 13px;
+}
+
+
+/* FORMULARIO DE CONTRASEÑA */
+
+.formulario-password {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    max-width: 550px;
+}
+
+.mostrar-password {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #475569;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.mostrar-password input {
+    width: 18px;
+    height: 18px;
+    accent-color: #174a6e;
+}
+
+.aviso-seguridad {
+    background-color: #f0f6fa;
+    border-left: 4px solid #174a6e;
+    border-radius: 6px;
+    padding: 20px;
+    margin-top: 25px;
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.aviso-seguridad strong {
+    color: #174a6e;
+}
+
+.aviso-seguridad p {
+    margin-bottom: 0;
+}
+
+
+/* BOTONES */
+
+.btn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.btn:focus-visible {
+    outline: 3px solid #3679a5;
+    outline-offset: 3px;
+}
+
+.primario {
+    background-color: #174a6e;
+    color: white;
+}
+
+.primario:hover:not(:disabled) {
+    background-color: #245c83;
+}
+
+.secundario {
+    background-color: #e5e7eb;
+    color: #374151;
+}
+
+.secundario:hover:not(:disabled) {
+    background-color: #d1d5db;
+}
+
+.acciones-perfil {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding-top: 25px;
+    margin-top: 25px;
+    border-top: 1px solid #e0e5eb;
+}
+
+
+/* MENSAJES */
+
+.mensaje {
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 25px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.exito {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.error {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+
+/* DISEÑO RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .tarjeta-perfil {
+        padding: 20px;
+    }
+
+    .grilla-datos {
+        grid-template-columns: 1fr;
+    }
+
+    .resumen-usuario {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .identidad h2 {
+        font-size: 22px;
+    }
+
+    .encabezado-perfil h1 {
+        font-size: 24px;
+    }
+
+    .acciones-perfil {
+        flex-direction: column;
+    }
+
+    .acciones-perfil .btn {
+        width: 100%;
+    }
+
+}

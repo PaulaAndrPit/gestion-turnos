@@ -1,0 +1,476 @@
+/* ENCABEZADO */
+
+.encabezado-reserva h1 {
+    font-size: 30px;
+    color: #174a6e;
+    margin: 20px 0 10px;
+}
+
+.encabezado-reserva p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.enlace-volver {
+    color: #174a6e;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.enlace-volver:hover {
+    text-decoration: underline;
+}
+
+
+/* INDICADOR DE PASOS */
+
+.indicador-pasos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    background-color: white;
+    border: 1px solid #e0e5eb;
+    border-radius: 10px;
+    padding: 25px 15px;
+    margin: 0;
+    list-style: none;
+}
+
+.paso {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    text-align: center;
+    color: #64748b;
+}
+
+.paso:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    top: 21px;
+    left: calc(50% + 30px);
+    width: calc(100% - 60px);
+    height: 3px;
+    background-color: #e2e8f0;
+}
+
+.paso.completado::after {
+    background-color: #174a6e;
+}
+
+.numero-paso {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: #e2e8f0;
+    color: #64748b;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.nombre-paso {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.paso.actual .numero-paso {
+    background-color: #174a6e;
+    color: white;
+    box-shadow: 0 0 0 5px #e4eff7;
+}
+
+.paso.actual .nombre-paso {
+    color: #174a6e;
+}
+
+.paso.completado .numero-paso {
+    background-color: #174a6e;
+    color: white;
+}
+
+.paso.completado .nombre-paso {
+    color: #174a6e;
+}
+
+
+/* FORMULARIO */
+
+.formulario-reserva {
+    padding: 35px;
+}
+
+.descripcion-paso {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+
+/* SELECCIÓN DE CARRERAS */
+
+.lista-carreras {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.opcion-carrera {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border: 1px solid #dbe2ea;
+    border-radius: 8px;
+    padding: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s,
+                border-color 0.2s;
+}
+
+.opcion-carrera:hover {
+    background-color: #f0f6fa;
+    border-color: #174a6e;
+}
+
+.opcion-carrera.seleccionada {
+    background-color: #e4eff7;
+    border-color: #174a6e;
+}
+
+.opcion-carrera input {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    accent-color: #174a6e;
+    cursor: pointer;
+}
+
+.opcion-carrera span {
+    color: #344054;
+    line-height: 1.5;
+}
+
+.contador-seleccion {
+    color: #174a6e;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+
+/* SELECCIÓN DE FECHA */
+
+.campo-fecha {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 350px;
+    margin-bottom: 30px;
+}
+
+.campo-fecha label {
+    color: #344054;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.campo-fecha select {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: white;
+    color: #344054;
+    font-size: 16px;
+}
+
+
+/* FRANJAS HORARIAS */
+
+.franja-reserva {
+    border: 1px solid #e0e5eb;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.franja-reserva h3 {
+    margin: 0 0 8px;
+    color: #174a6e;
+}
+
+.franja-reserva p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.grilla-horarios {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.horario {
+    background-color: white;
+    border: 1px solid #b9cfdf;
+    color: #174a6e;
+    border-radius: 6px;
+    padding: 12px 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.horario:hover {
+    background-color: #e4eff7;
+}
+
+.horario.seleccionado {
+    background-color: #174a6e;
+    border-color: #174a6e;
+    color: white;
+}
+
+.sin-horarios {
+    font-style: italic;
+}
+
+.seleccion-horario {
+    background-color: #e4eff7;
+    border-left: 4px solid #174a6e;
+    border-radius: 5px;
+    padding: 18px;
+    color: #174a6e;
+    line-height: 1.6;
+}
+
+
+/* RESUMEN DE LA RESERVA */
+
+.resumen-reserva {
+    background-color: #f8fafc;
+    border: 1px solid #e0e5eb;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.resumen-reserva h3 {
+    margin: 0 0 15px;
+    font-size: 18px;
+}
+
+.dato-resumen {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.dato-resumen:last-child {
+    border-bottom: none;
+}
+
+.dato-resumen span {
+    color: #64748b;
+}
+
+.dato-resumen strong {
+    color: #344054;
+    max-width: 100%;
+}
+
+.formulario-reserva .datos-turno {
+    margin-bottom: 20px;
+}
+
+
+/* AVISOS */
+
+.aviso-reserva {
+    background-color: #f0f6fa;
+    border-left: 4px solid #174a6e;
+    color: #475569;
+    padding: 18px;
+    border-radius: 6px;
+    margin-top: 20px;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.aviso-reserva strong {
+    color: #174a6e;
+}
+
+.aviso-reserva p {
+    margin-bottom: 0;
+}
+
+.alerta-error {
+    background-color: #fee2e2;
+    color: #b91c1c;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+
+/* BOTONES DE NAVEGACIÓN */
+
+.acciones-reserva {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding-top: 25px;
+    margin-top: 25px;
+    border-top: 1px solid #e0e5eb;
+}
+
+.btn-secundario {
+    background-color: white;
+    color: #174a6e;
+    border: 1px solid #174a6e;
+}
+
+.btn-secundario:hover {
+    background-color: #e4eff7;
+    color: #174a6e;
+}
+
+.btn-confirmar {
+    background-color: #15803d;
+}
+
+.btn-confirmar:hover {
+    background-color: #166534;
+}
+
+
+/* RESERVA EXITOSA */
+
+.reserva-exitosa {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    border-top: 5px solid #15803d;
+    padding: 40px;
+}
+
+.icono-exito {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #dcfce7;
+    color: #15803d;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.reserva-exitosa h2 {
+    color: #15803d;
+    margin: 0;
+}
+
+.reserva-exitosa > p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.comprobante {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: #f0f6fa;
+    border: 1px solid #dbe7ef;
+    border-radius: 10px;
+    padding: 30px;
+    width: 100%;
+    max-width: 450px;
+}
+
+.comprobante span {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.comprobante strong {
+    color: #174a6e;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.reserva-exitosa .carreras-turno {
+    width: 100%;
+    max-width: 650px;
+    text-align: left;
+}
+
+
+/* ACCESIBILIDAD */
+
+.horario:focus-visible,
+.btn-aspirante:focus-visible,
+.campo-fecha select:focus-visible {
+    outline: 3px solid #3679a5;
+    outline-offset: 3px;
+}
+
+
+/* DISEÑO RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .formulario-reserva,
+    .reserva-exitosa {
+        padding: 20px;
+    }
+
+    .encabezado-reserva h1 {
+        font-size: 24px;
+    }
+
+    .indicador-pasos {
+        padding: 20px 8px;
+    }
+
+    .nombre-paso {
+        font-size: 12px;
+    }
+
+    .opcion-carrera {
+        padding: 15px;
+    }
+
+    .grilla-horarios {
+        grid-template-columns: repeat(auto-fill, minmax(65px, 1fr));
+    }
+
+    .acciones-reserva {
+        flex-direction: column;
+    }
+
+    .acciones-reserva .btn-aspirante {
+        width: 100%;
+    }
+
+    .dato-resumen {
+        flex-direction: column;
+    }
+
+}

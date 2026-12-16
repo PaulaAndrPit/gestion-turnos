@@ -1,0 +1,399 @@
+/* CONTENEDOR PRINCIPAL */
+
+.panel-aspirante {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+
+/* BIENVENIDA */
+
+.bienvenida {
+    background: linear-gradient(
+        120deg,
+        #174a6e,
+        #28658e
+    );
+    color: white;
+    border-radius: 12px;
+    padding: 35px;
+}
+
+.etiqueta-panel {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #d6e8f5;
+    margin-bottom: 12px;
+}
+
+.bienvenida h1 {
+    color: white;
+    font-size: 30px;
+    margin: 0 0 15px;
+}
+
+.bienvenida p {
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+.institucion {
+    font-size: 14px;
+    color: #d6e8f5;
+}
+
+
+/* TARJETAS */
+
+.tarjeta {
+    background-color: white;
+    border: 1px solid #e0e5eb;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.tarjeta h2,
+.tarjeta h3 {
+    color: #174a6e;
+}
+
+.tarjeta h2 {
+    margin-top: 0;
+    font-size: 22px;
+}
+
+
+/* BOTONES */
+
+.btn-aspirante {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    background-color: #174a6e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 20px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-aspirante:hover {
+    background-color: #28658e;
+    color: white;
+    text-decoration: none;
+}
+
+.btn-aspirante:disabled {
+    background-color: #e2e8f0;
+    color: #64748b;
+    cursor: not-allowed;
+}
+
+
+/* TARJETA DEL TURNO PRINCIPAL */
+
+.turno-principal {
+    border-top: 5px solid #174a6e;
+}
+
+.encabezado-turno {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 1px solid #e0e5eb;
+    padding-bottom: 18px;
+    margin-bottom: 20px;
+}
+
+.encabezado-turno h2 {
+    margin: 0;
+}
+
+.estado-pendiente {
+    background-color: #fef3c7;
+    color: #92400e;
+    border-radius: 20px;
+    padding: 7px 15px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* ASPIRANTE SIN TURNO */
+
+.sin-turno {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+    padding: 25px 15px;
+}
+
+.sin-turno h3 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.sin-turno p {
+    color: #64748b;
+    max-width: 500px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.icono-calendario {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e8f1f8;
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    font-size: 35px;
+    margin-bottom: 5px;
+}
+
+
+/* ASPIRANTE CON TURNO */
+
+.turno-reservado {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.numero-turno {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0;
+}
+
+.datos-turno {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.dato-turno {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: #f0f6fa;
+    border: 1px solid #dbe7ef;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.dato-turno span {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.dato-turno strong {
+    color: #174a6e;
+    font-size: 27px;
+}
+
+.carreras-turno {
+    border: 1px solid #e0e5eb;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.carreras-turno h3 {
+    margin: 0 0 15px;
+    font-size: 17px;
+}
+
+.carreras-turno ul {
+    padding-left: 20px;
+    margin: 0;
+    color: #475569;
+    line-height: 1.8;
+}
+
+.acciones-turno {
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+/* ACCESOS DIRECTOS */
+
+.seccion-accesos > h2 {
+    color: #174a6e;
+    font-size: 23px;
+    margin: 0 0 20px;
+}
+
+.accesos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.acceso {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.acceso:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(23, 74, 110, 0.10);
+}
+
+.icono-acceso {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e8f1f8;
+    width: 55px;
+    height: 55px;
+    border-radius: 10px;
+    font-size: 26px;
+}
+
+.acceso h3 {
+    font-size: 20px;
+    margin: 0;
+}
+
+.acceso p {
+    color: #64748b;
+    line-height: 1.6;
+    font-size: 14px;
+    margin: 0;
+}
+
+.acceso .btn-aspirante {
+    margin-top: auto;
+    width: 100%;
+}
+
+.contador-turnos {
+    font-size: 13px;
+    color: #174a6e;
+    font-weight: bold;
+}
+
+
+/* INFORMACIÓN IMPORTANTE */
+
+.informacion-importante {
+    border-left: 5px solid #174a6e;
+}
+
+.horarios-atencion {
+    background-color: #f0f6fa;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.horarios-atencion h3 {
+    margin: 0 0 10px;
+    font-size: 17px;
+}
+
+.horarios-atencion p {
+    color: #475569;
+    margin: 0 0 15px;
+}
+
+.franjas-horarias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.franjas-horarias span {
+    background-color: white;
+    border: 1px solid #dbe7ef;
+    color: #174a6e;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 10px 18px;
+    border-radius: 6px;
+}
+
+.recomendaciones {
+    padding-left: 22px;
+    margin-bottom: 0;
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.recomendaciones li {
+    margin-bottom: 10px;
+}
+
+.sin-turno .mensaje-error {
+    color: #b91c1c;
+}
+
+
+/* DISEÑO RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .accesos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .panel-aspirante {
+        gap: 20px;
+    }
+
+    .bienvenida {
+        padding: 25px;
+    }
+
+    .bienvenida h1 {
+        font-size: 24px;
+    }
+
+    .accesos,
+    .datos-turno {
+        grid-template-columns: 1fr;
+    }
+
+    .tarjeta {
+        padding: 20px;
+    }
+
+    .acciones-turno {
+        justify-content: stretch;
+    }
+
+    .acciones-turno .btn-aspirante {
+        width: 100%;
+    }
+
+    .dato-turno strong {
+        font-size: 23px;
+    }
+
+}

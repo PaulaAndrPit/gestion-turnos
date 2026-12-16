@@ -1,0 +1,308 @@
+.pagina-inicio {
+    width: 100%;
+}
+
+
+/* PORTADA INSTITUCIONAL */
+
+.portada {
+
+    min-height: 590px;
+
+    display: flex;
+    align-items: center;
+
+    background-image:
+
+        linear-gradient(
+            90deg,
+            rgba(18, 59, 88, 0.97) 0%,
+            rgba(23, 74, 110, 0.87) 35%,
+            rgba(23, 74, 110, 0.45) 75%,
+            rgba(23, 74, 110, 0.30) 100%
+        ),
+
+        url('../images/frente-curzas.png');
+
+    background-size: cover;
+    background-position: center 40%;
+    background-repeat: no-repeat;
+
+    color: white;
+
+    padding: 70px 8%;
+
+}
+
+.contenido-portada {
+    max-width: 720px;
+}
+
+.etiqueta-institucional {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #dbeafe;
+    margin-bottom: 25px;
+}
+
+.portada h1 {
+    font-size: clamp(36px, 5vw, 62px);
+    line-height: 1.12;
+    color: white;
+    margin: 0 0 25px;
+}
+
+.portada h2 {
+    font-size: 26px;
+    font-weight: normal;
+    color: white;
+    margin: 0 0 12px;
+}
+
+.nombre-complejo {
+    color: #dbeafe;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.separador {
+    width: 75px;
+    height: 4px;
+    background-color: #93c5fd;
+    margin: 28px 0;
+    border-radius: 2px;
+}
+
+.descripcion-portada {
+    max-width: 520px;
+    font-size: 19px;
+    line-height: 1.8;
+    color: #f1f5f9;
+}
+
+
+/* BOTONES DE LA PORTADA */
+
+.acciones-portada {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.boton-portada {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.principal {
+    background-color: white;
+    color: var(--azul-institucional);
+    border: 2px solid white;
+}
+
+.principal:hover {
+    background-color: #e4eff7;
+}
+
+.alternativo {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: white;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+}
+
+.alternativo:hover {
+    background-color: rgba(255, 255, 255, 0.20);
+}
+
+
+/* SECCIÓN CÓMO FUNCIONA */
+
+.como-funciona {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 70px 30px;
+    text-align: center;
+}
+
+.etiqueta-seccion {
+    color: var(--azul-intermedio);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.como-funciona h2 {
+    color: var(--azul-institucional);
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.descripcion-seccion {
+    color: var(--texto-secundario);
+    font-size: 17px;
+}
+
+.grilla-pasos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.tarjeta-paso {
+    background-color: white;
+    border: 1px solid var(--borde);
+    border-radius: var(--radio-mediano);
+    padding: 35px 25px;
+    box-shadow: var(--sombra-suave);
+    transition: transform 0.2s;
+}
+
+.tarjeta-paso:hover {
+    transform: translateY(-5px);
+}
+
+.numero-paso {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    background-color: var(--azul-claro);
+    color: var(--azul-institucional);
+    border-radius: 50%;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.tarjeta-paso h3 {
+    color: var(--azul-institucional);
+    font-size: 21px;
+    margin: 25px 0 15px;
+}
+
+.tarjeta-paso p {
+    color: var(--texto-secundario);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+
+/* INFORMACIÓN INSTITUCIONAL */
+
+.informacion-institucional {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    background-color: var(--azul-claro);
+    padding: 40px 8%;
+    border-top: 1px solid #cbdce8;
+}
+
+.informacion-institucional div {
+    max-width: 750px;
+}
+
+.informacion-institucional h2 {
+    color: var(--azul-institucional);
+    margin-top: 0;
+}
+
+.informacion-institucional p {
+    color: #475569;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+.enlace-institucional {
+    color: var(--azul-institucional);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.enlace-institucional:hover {
+    text-decoration: underline;
+}
+
+
+/* ACCESIBILIDAD */
+
+.boton-portada:focus-visible,
+.enlace-institucional:focus-visible {
+    outline: 3px solid #60a5fa;
+    outline-offset: 4px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .portada {
+        min-height: 560px;
+        padding: 50px 25px;
+
+        background-image:
+
+            linear-gradient(
+                rgba(18, 59, 88, 0.88),
+                rgba(23, 74, 110, 0.78)
+            ),
+
+            url('../images/frente-curzas.png');
+
+        background-position: center;
+    }
+
+    .portada h2 {
+        font-size: 22px;
+    }
+
+    .descripcion-portada {
+        font-size: 16px;
+    }
+
+    .grilla-pasos {
+        grid-template-columns: 1fr;
+    }
+
+    .como-funciona {
+        padding: 45px 20px;
+    }
+
+    .como-funciona h2 {
+        font-size: 28px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .acciones-portada {
+        flex-direction: column;
+    }
+
+    .boton-portada {
+        width: 100%;
+    }
+
+    .etiqueta-institucional {
+        font-size: 11px;
+    }
+
+}

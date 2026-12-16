@@ -1,0 +1,35 @@
+:root {
+
+    /* PALETA INSTITUCIONAL */
+
+    --azul-institucional: #174a6e;
+    --azul-oscuro: #123b58;
+    --azul-intermedio: #3679a5;
+    --azul-claro: #e4eff7;
+
+    --blanco: #ffffff;
+    --fondo-general: #f4f6f9;
+    --texto-principal: #263238;
+    --texto-secundario: #64748b;
+    --borde: #e0e5eb;
+
+    --verde-exito: #166534;
+    --rojo-error: #b91c1c;
+
+    /* TIPOGRAFÍA */
+
+    --fuente-principal: Arial, Helvetica, sans-serif;
+
+    /* BORDES */
+
+    --radio-pequeno: 6px;
+    --radio-mediano: 10px;
+    --radio-grande: 16px;
+
+    /* SOMBRAS */
+
+    --sombra-suave: 0 3px 10px rgba(0, 0, 0, 0.06);
+
+    --sombra-tarjeta: 0 8px 25px rgba(0, 0, 0, 0.10);
+
+}

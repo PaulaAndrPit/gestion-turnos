@@ -1,0 +1,42 @@
+# Variables de entorno
+.env
+.env.*
+!.env.example
+!.env-dist
+
+# Archivos generados por Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Entornos virtuales
+venv/
+.venv/
+
+# Dependencias de Vue
+node_modules/
+
+# Compilacion del frontend
+dist/
+.vite/
+
+# Datos de PostgreSQL
+backend/postgres/
+postgres_data/
+pgdata/
+
+# Copias de seguridad
+*.dump
+*.backup
+
+# Claves privadas
+*.pem
+*.key
+
+# Archivos temporales
+*.log
+*.swp
+
+# Configuracion del editor
+.vscode/
+.idea/
